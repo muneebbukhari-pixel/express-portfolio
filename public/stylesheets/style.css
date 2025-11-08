@@ -1,0 +1,104 @@
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: aliceblue;
+  color: midnightblue;
+  margin: 0;
+  padding: 0;
+}
+
+.custom-navbar {
+  background: linear-gradient(90deg, navy, midnightblue);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.custom-navbar .navbar-brand {
+  color: mediumturquoise;
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+
+.custom-navbar .nav-link {
+  color: lightsteelblue;
+  margin-left: 15px;
+  transition: color 0.2s ease;
+}
+
+.custom-navbar .nav-link:hover {
+  color: mediumturquoise;
+}
+
+h1 {
+  color: midnightblue;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+a {
+  color: royalblue;
+  text-decoration: none;
+}
+
+a:hover {
+  color: mediumturquoise;
+}
+
+.container {
+  max-width: 900px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  margin-bottom: 60px;
+}
+
+.custom-footer {
+  background: linear-gradient(90deg, midnightblue, navy);
+  color: ghostwhite;
+  text-align: center;
+  padding: 25px 0;
+  font-size: 0.9rem;
+}
+
+.custom-footer a {
+  color: mediumturquoise;
+  font-weight: 500;
+}
+
+.custom-footer a:hover {
+  text-decoration: underline;
+}
+
+form label {
+  font-weight: 600;
+  color: midnightblue;
+}
+
+form input,
+form textarea {
+  border: 1px solid lightsteelblue;
+  border-radius: 6px;
+  padding: 10px;
+  width: 100%;
+  background-color: lavender;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: mediumturquoise;
+  box-shadow: 0 0 5px rgba(72, 209, 204, 0.5);
+}
+
+form button {
+  background-color: mediumturquoise;
+  color: midnightblue;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  transition: 0.2s ease;
+}
+
+form button:hover {
+  background-color: turquoise;
+}
